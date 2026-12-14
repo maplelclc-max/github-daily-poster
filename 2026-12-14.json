@@ -1,0 +1,72 @@
+[
+  {
+    "name": "twobirdsfly/Hentai-Park",
+    "stars": 3388,
+    "lang": "TypeScript",
+    "note": "跨平台成人内容聚合客户端，支持搜索、订阅与离线阅读。",
+    "change": "首次采集"
+  },
+  {
+    "name": "heygen-com/hyperframes",
+    "stars": 2731,
+    "lang": "TypeScript",
+    "note": "用代码剪辑视频，也能通过自然语言创建或重制视频。",
+    "change": "首次采集"
+  },
+  {
+    "name": "mksglu/context-mode",
+    "stars": 1524,
+    "lang": "JavaScript",
+    "note": "把工具输出保留在本地，减少编程助手的上下文占用。",
+    "change": "首次采集"
+  },
+  {
+    "name": "abhinavxd/libredesk",
+    "stars": 773,
+    "lang": "Go",
+    "note": "可自行部署的客服工单系统，单个程序即可运行。",
+    "change": "首次采集"
+  },
+  {
+    "name": "NousResearch/hermes-agent",
+    "stars": 676,
+    "lang": "Python",
+    "note": "能从使用经历中积累经验的个人智能助手。",
+    "change": "首次采集"
+  },
+  {
+    "name": "KeygraphHQ/shannon",
+    "stars": 672,
+    "lang": "TypeScript",
+    "note": "面向网页和应用接口的自动化安全测试工具。",
+    "change": "首次采集"
+  },
+  {
+    "name": "AlexsJones/llmfit",
+    "stars": 553,
+    "lang": "Rust",
+    "note": "根据电脑硬件挑选适合在本地运行的大语言模型。",
+    "change": "首次采集"
+  },
+  {
+    "name": "Alishahryar1/free-claude-code",
+    "stars": 500,
+    "lang": "Python",
+    "note": "为多种编程助手接入提供免费额度的模型服务。",
+    "change": "首次采集"
+  },
+  {
+    "name": "Genymobile/scrcpy",
+    "stars": 165,
+    "lang": "C",
+    "note": "在电脑上显示并操控安卓手机，无需安装手机端应用。",
+    "change": "首次采集"
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "stars": 131,
+    "lang": "Rust",
+    "note": "用 Rust 重新实现的《我的世界》游戏项目。",
+    "change": "首次采集"
+  }
+]
