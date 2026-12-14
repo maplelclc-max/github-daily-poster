@@ -1,0 +1,94 @@
+name: Daily Poster
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '32 0 * * *'
+permissions:
+  contents: write
+jobs:
+  poster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk
+          python3 -m pip install beautifulsoup4 pillow requests
+      - name: Draw ranking
+        shell: python
+        run: |
+          from PIL import Image,ImageDraw,ImageFont
+          from bs4 import BeautifulSoup
+          import datetime as dt, json, os, re, html, requests, subprocess, functools
+          from pathlib import Path
+          day=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
+          fn=lambda d:Path(str(d)+'.json')
+          old=fn(day-dt.timedelta(days=1))
+          yesterday=[r['name'].lower() for r in json.loads(old.read_text())] if old.exists() else []
+          res=requests.get('https://github.com/trending?since=daily',timeout=40)
+          res.raise_for_status()
+          rows=[]
+          for el in BeautifulSoup(res.content,'html.parser').select('article.Box-row'):
+              name=el.select_one('h2 a')['href'].strip('/')
+              stars=re.search(r'([\d,]+)\s+stars? today',el.get_text(' ',strip=True))
+              if not stars or not re.fullmatch(r'[\w.-]+/[\w.-]+',name): continue
+              desc=el.p.get_text(' ',strip=True)[:350] if el.p else ''
+              lang=el.select_one('[itemprop=programmingLanguage]')
+              rows.append(dict(name=name,stars=int(stars[1].replace(',','')),desc=desc,lang=lang.text.strip() if lang else ''))
+          rows=sorted(rows,key=lambda r:-r['stars'])[:10]
+          assert len(rows)>=5
+          samples={'Hentai-Park':'跨平台成人内容聚合客户端，支持搜索、订阅与离线阅读。','hyperframes':'用代码剪辑视频，也能通过自然语言创建或重制视频。','context-mode':'把工具输出保留在本地，减少编程助手的上下文占用。','libredesk':'可自行部署的客服工单系统，单个程序即可运行。','hermes-agent':'能从使用经历中积累经验的个人智能助手。','shannon':'面向网页和应用接口的自动化安全测试工具。','llmfit':'根据电脑硬件挑选适合在本地运行的大语言模型。','free-claude-code':'为多种编程助手接入提供免费额度的模型服务。','scrcpy':'在电脑上显示并操控安卓手机，无需安装手机端应用。','horizon':'用 Rust 重新实现的《我的世界》游戏项目。','skills':'为 Codex 整理可复用的任务技能。','qBittorrent':'开源的 BT 下载和种子管理客户端。','openai-cookbook':'通过示例学习如何使用 OpenAI 接口。'}
+          known=dict(zip('twobirdsfly heygen-com mksglu abhinavxd NousResearch KeygraphHQ AlexsJones Alishahryar1 Genymobile horizon-rust openai qbittorrent openai'.split(),samples))
+          def zh(r):
+              owner,project=r['name'].split('/')
+              if known.get(owner)==project: return samples[project]
+              s=r['desc'].split(' | ')[0]
+              if re.search('[一-鿿]{4}',s): return s[:100]
+              if s:
+                  try:
+                      data=requests.get('https://translate.googleapis.com/translate_a/single',params=dict(client='gtx',sl='auto',tl='zh-CN',dt='t',q=s),timeout=7).json()
+                      note=''.join(x[0] for x in data[0])
+                      if re.search('[一-鿿]',note): return note[:110]
+                  except Exception: pass
+              return (r['lang']+' 开源项目' if r['lang'] else '开源项目')+'，中文简介暂缺，点击查看项目说明。'
+          for i,r in enumerate(rows,1):
+              r['note']=zh(r).replace('\n',' ')
+              del r['desc']
+              name=r['name'].lower()
+              r['change']='首次采集' if not yesterday else '新进榜单' if name not in yesterday else '与昨日持平' if yesterday.index(name)+1==i else '昨日第 %d 名 · %s %d 位'%(yesterday.index(name)+1,'上升' if yesterday.index(name)+1>i else '下降',abs(yesterday.index(name)+1-i))
+          fn(day).write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          black='#10120f'; grey='#62665e'; yellow='#edff00'; paper='#f8f8f3'
+          im=Image.new('RGB',(1080,1440),paper); d=ImageDraw.Draw(im)
+          @functools.lru_cache(None)
+          def font(size,bold):
+              return ImageFont.truetype('/usr/share/fonts/opentype/noto/NotoSansCJK-'+('Bold' if bold else 'Regular')+'.ttc',size,index=2)
+          def txt(x,y,s,size=24,color=black,b=True,w=960,align='lm',minimum=20):
+              while size>minimum and d.textlength(s,font=font(size,b))>w: size-=1
+              f=font(size,b)
+              if d.textlength(s,font=f)>w:
+                  while s and d.textlength(s+'…',font=f)>w: s=s[:-1]
+                  s+='…'
+              d.text((x,y),s,font=f,fill=color,anchor=align)
+          def box(x,y,w,h,c): d.rectangle((x,y,x+w-1,y+h-1),fill=c)
+          box(56,44,197,42,yellow);txt(69,64,'开源项目速览',26);box(56,101,95,6,black)
+          txt(53,163,'GitHub 日榜',76);txt(1024,65,day.strftime('%Y.%m.%d'),29,align='rm');txt(1024,112,'星期'+'一二三四五六日'[day.weekday()],25,grey,align='rm')
+          txt(1024,176,'按今日新增星标排序',24,grey,False,align='rm');box(56,221,968,3,black)
+          a=rows[0];box(34,248,7,114,black);txt(56,254,'今日第一',25);txt(190,254,a['change'],21,grey,False)
+          txt(55,309,a['name'],47,w=720);txt(56,363,a['note'].split('。')[0],26,grey,False,945,minimum=23)
+          box(798,256,226,76,black);txt(911,292,'+{:,}'.format(a['stars']),47,yellow,w=206,align='mm');box(56,402,968,4,black)
+          for i,r in enumerate(rows[1:],2):
+              y=408+(i-2)*104
+              box(56,y+20,52,43,black if i<=4 else '#e6e8df');txt(82,y+40,'%02d'%i,24,yellow if i<=4 else grey,align='mm')
+              txt(126,y+29,r['name'],30,w=495);txt(126,y+72,r['note'].split('。')[0],23,grey,False,w=675,minimum=21)
+              if yesterday: txt(806,y+29,r['change'],20,grey,False,180,'rm',17)
+              txt(1024,y+30,'+{:,}'.format(r['stars']),30,align='rm');box(840,y+69,184,6,'#dedfd8');box(840,y+69,max(3,int(184*r['stars']/rows[1]['stars'])),6,black if i<=4 else '#90948d');box(56,y+103,968,1,'#cfd1c9')
+          box(56,1363,968,3,black);txt(56,1396,'来源  GitHub Trending   /   全语言日榜',21,grey,False);txt(1024,1396,'入榜项目  %02d'%len(rows),22,align='rm')
+          im.save(str(day)+'.png',optimize=True)
+      - name: Publish image and data
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- *.json *.png
+          git diff --cached --quiet || git commit -m 'Update daily ranking'
+          git push
