@@ -1,0 +1,72 @@
+[
+  {
+    "name": "heygen-com/hyperframes",
+    "stars": 3188,
+    "lang": "TypeScript",
+    "note": "用代码剪辑视频，也能通过自然语言创建或重制视频。",
+    "change": "首次采集"
+  },
+  {
+    "name": "twobirdsfly/Hentai-Park",
+    "stars": 2655,
+    "lang": "TypeScript",
+    "note": "跨平台成人内容聚合客户端，支持搜索、订阅与离线阅读。",
+    "change": "首次采集"
+  },
+  {
+    "name": "BitterSecurity/Decepticon",
+    "stars": 1689,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "首次采集"
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "stars": 1215,
+    "lang": "Rust",
+    "note": "用 Rust 重新实现的《我的世界》游戏项目。",
+    "change": "首次采集"
+  },
+  {
+    "name": "mksglu/context-mode",
+    "stars": 970,
+    "lang": "JavaScript",
+    "note": "把工具输出保留在本地，减少编程助手的上下文占用。",
+    "change": "首次采集"
+  },
+  {
+    "name": "mattpocock/skills",
+    "stars": 904,
+    "lang": "Shell",
+    "note": "Shell 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "首次采集"
+  },
+  {
+    "name": "NousResearch/hermes-agent",
+    "stars": 671,
+    "lang": "Python",
+    "note": "能从使用经历中积累经验的个人智能助手。",
+    "change": "首次采集"
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "stars": 616,
+    "lang": "Rust",
+    "note": "Rust 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "首次采集"
+  },
+  {
+    "name": "obra/superpowers",
+    "stars": 589,
+    "lang": "Shell",
+    "note": "Shell 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "首次采集"
+  },
+  {
+    "name": "openai/plugins",
+    "stars": 232,
+    "lang": "JavaScript",
+    "note": "JavaScript 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "首次采集"
+  }
+]
