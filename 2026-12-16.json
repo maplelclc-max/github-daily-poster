@@ -1,72 +1,72 @@
 [
   {
+    "name": "BitterSecurity/Decepticon",
+    "stars": 2615,
+    "lang": "Python",
+    "note": "红队自主黑客代理",
+    "change": "首次采集"
+  },
+  {
     "name": "heygen-com/hyperframes",
-    "stars": 3188,
+    "stars": 2126,
     "lang": "TypeScript",
     "note": "用代码剪辑视频，也能通过自然语言创建或重制视频。",
     "change": "首次采集"
   },
   {
-    "name": "twobirdsfly/Hentai-Park",
-    "stars": 2655,
-    "lang": "TypeScript",
-    "note": "跨平台成人内容聚合客户端，支持搜索、订阅与离线阅读。",
-    "change": "首次采集"
-  },
-  {
-    "name": "BitterSecurity/Decepticon",
-    "stars": 1689,
-    "lang": "Python",
-    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "name": "mattpocock/skills",
+    "stars": 1313,
+    "lang": "Shell",
+    "note": "真正工程师的技能。直接来自我的 .agents 目录。",
     "change": "首次采集"
   },
   {
     "name": "horizon-rust/horizon",
-    "stars": 1215,
+    "stars": 1040,
     "lang": "Rust",
     "note": "用 Rust 重新实现的《我的世界》游戏项目。",
     "change": "首次采集"
   },
   {
-    "name": "mksglu/context-mode",
-    "stars": 970,
-    "lang": "JavaScript",
-    "note": "把工具输出保留在本地，减少编程助手的上下文占用。",
-    "change": "首次采集"
-  },
-  {
-    "name": "mattpocock/skills",
-    "stars": 904,
-    "lang": "Shell",
-    "note": "Shell 开源项目，中文简介暂缺，点击查看项目说明。",
-    "change": "首次采集"
-  },
-  {
-    "name": "NousResearch/hermes-agent",
-    "stars": 671,
-    "lang": "Python",
-    "note": "能从使用经历中积累经验的个人智能助手。",
-    "change": "首次采集"
-  },
-  {
     "name": "danieldaeschle/rusty-teams",
-    "stars": 616,
+    "stars": 830,
     "lang": "Rust",
-    "note": "Rust 开源项目，中文简介暂缺，点击查看项目说明。",
-    "change": "首次采集"
-  },
-  {
-    "name": "obra/superpowers",
-    "stars": 589,
-    "lang": "Shell",
-    "note": "Shell 开源项目，中文简介暂缺，点击查看项目说明。",
+    "note": "快速、原生的 Microsoft Teams 聊天客户端。",
     "change": "首次采集"
   },
   {
     "name": "openai/plugins",
-    "stars": 232,
+    "stars": 621,
     "lang": "JavaScript",
-    "note": "JavaScript 开源项目，中文简介暂缺，点击查看项目说明。",
+    "note": "OpenAI 插件",
+    "change": "首次采集"
+  },
+  {
+    "name": "Zaneris/passenger",
+    "stars": 521,
+    "lang": "C#",
+    "note": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的调试器、CPU 和内存分析器、适用于 Avalonia",
+    "change": "首次采集"
+  },
+  {
+    "name": "jamwithai/production-agentic-rag-course",
+    "stars": 170,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "首次采集"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "stars": 160,
+    "lang": "HTML",
+    "note": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+    "change": "首次采集"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "stars": 48,
+    "lang": "Go",
+    "note": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
     "change": "首次采集"
   }
 ]
