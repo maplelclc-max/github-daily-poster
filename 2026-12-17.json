@@ -1,0 +1,72 @@
+[
+  {
+    "name": "BitterSecurity/Decepticon",
+    "stars": 2614,
+    "lang": "Python",
+    "note": "红队自主黑客代理",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "heygen-com/hyperframes",
+    "stars": 2118,
+    "lang": "TypeScript",
+    "note": "用代码剪辑视频，也能通过自然语言创建或重制视频。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "mattpocock/skills",
+    "stars": 1313,
+    "lang": "Shell",
+    "note": "真正工程师的技能。直接来自我的 .agents 目录。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "horizon-rust/horizon",
+    "stars": 1040,
+    "lang": "Rust",
+    "note": "用 Rust 重新实现的《我的世界》游戏项目。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "stars": 825,
+    "lang": "Rust",
+    "note": "快速、原生的 Microsoft Teams 聊天客户端。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "stars": 753,
+    "lang": "HTML",
+    "note": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+    "change": "昨日第 9 名 · 上升 3 位"
+  },
+  {
+    "name": "openai/plugins",
+    "stars": 620,
+    "lang": "JavaScript",
+    "note": "OpenAI 插件",
+    "change": "昨日第 6 名 · 下降 1 位"
+  },
+  {
+    "name": "Zaneris/passenger",
+    "stars": 523,
+    "lang": "C#",
+    "note": "用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带热重载功能的调试器、CPU 和内存分析器、适用于 Avalonia",
+    "change": "昨日第 7 名 · 下降 1 位"
+  },
+  {
+    "name": "jamwithai/production-agentic-rag-course",
+    "stars": 173,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "昨日第 8 名 · 下降 1 位"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "stars": 48,
+    "lang": "Go",
+    "note": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
+    "change": "与昨日持平"
+  }
+]
