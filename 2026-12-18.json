@@ -1,0 +1,72 @@
+[
+  {
+    "name": "BitterSecurity/Decepticon",
+    "stars": 1419,
+    "lang": "Python",
+    "note": "红队自主黑客代理",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "mattpocock/skills",
+    "stars": 1347,
+    "lang": "Shell",
+    "note": "真正工程师的技能。直接来自我的 .agents 目录。",
+    "change": "昨日第 3 名 · 上升 1 位"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "stars": 1265,
+    "lang": "HTML",
+    "note": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+    "change": "昨日第 6 名 · 上升 3 位"
+  },
+  {
+    "name": "openai/plugins",
+    "stars": 1248,
+    "lang": "JavaScript",
+    "note": "OpenAI 插件",
+    "change": "昨日第 7 名 · 上升 3 位"
+  },
+  {
+    "name": "danieldaeschle/rusty-teams",
+    "stars": 670,
+    "lang": "Rust",
+    "note": "快速、原生的 Microsoft Teams 聊天客户端。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "obra/superpowers",
+    "stars": 571,
+    "lang": "Shell",
+    "note": "有效的代理技能框架和软件开发方法。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "Zaneris/passenger",
+    "stars": 386,
+    "lang": "C#",
+    "note": "适用于 Windows、macOS 和 Linux 上的 C# 和 .NET 的免费开源 IDE：逐步调试、热重载、CPU 和内存分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器以及 AI",
+    "change": "昨日第 8 名 · 上升 1 位"
+  },
+  {
+    "name": "gofiber/fiber",
+    "stars": 385,
+    "lang": "Go",
+    "note": "⚡️ 用 Go 编写的受 Express 启发的 Web 框架",
+    "change": "新进榜单"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "stars": 369,
+    "lang": "Go",
+    "note": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
+    "change": "昨日第 10 名 · 上升 1 位"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "stars": 265,
+    "lang": "Python",
+    "note": "Gemini API、SDK 和模型/代理交互的技能",
+    "change": "新进榜单"
+  }
+]
