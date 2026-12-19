@@ -1,0 +1,72 @@
+[
+  {
+    "name": "mattpocock/skills",
+    "stars": 1243,
+    "lang": "Shell",
+    "note": "真正工程师的技能。直接来自我的 .agents 目录。",
+    "change": "昨日第 2 名 · 上升 1 位"
+  },
+  {
+    "name": "shanraisshan/claude-code-best-practice",
+    "stars": 1184,
+    "lang": "HTML",
+    "note": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+    "change": "昨日第 3 名 · 上升 1 位"
+  },
+  {
+    "name": "openai/plugins",
+    "stars": 1136,
+    "lang": "JavaScript",
+    "note": "OpenAI 插件",
+    "change": "昨日第 4 名 · 上升 1 位"
+  },
+  {
+    "name": "commaai/openpilot",
+    "stars": 719,
+    "lang": "Python",
+    "note": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "stars": 718,
+    "lang": "Python",
+    "note": "Gemini API、SDK 和模型/代理交互的技能",
+    "change": "昨日第 10 名 · 上升 5 位"
+  },
+  {
+    "name": "obra/superpowers",
+    "stars": 712,
+    "lang": "Shell",
+    "note": "有效的代理技能框架和软件开发方法。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "stars": 677,
+    "lang": "TypeScript",
+    "note": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "aquasecurity/trivy",
+    "stars": 323,
+    "lang": "Go",
+    "note": "查找容器、Kubernetes、代码存储库、云等中的漏洞、错误配置、秘密、SBOM",
+    "change": "昨日第 9 名 · 上升 1 位"
+  },
+  {
+    "name": "unitycatalog/unitycatalog",
+    "stars": 68,
+    "lang": "Java",
+    "note": "数据和人工智能的开放式多模式目录",
+    "change": "新进榜单"
+  },
+  {
+    "name": "NVIDIA/physicsnemo",
+    "stars": 38,
+    "lang": "Python",
+    "note": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
+    "change": "新进榜单"
+  }
+]
