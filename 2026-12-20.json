@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Leonxlnx/cinetic",
+    "stars": 1319,
+    "lang": "TypeScript",
+    "note": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+    "change": "昨日第 7 名 · 上升 6 位"
+  },
+  {
+    "name": "mattpocock/skills",
+    "stars": 1170,
+    "lang": "Shell",
+    "note": "真正工程师的技能。直接来自我的 .agents 目录。",
+    "change": "昨日第 1 名 · 下降 1 位"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "stars": 595,
+    "lang": "Rust",
+    "note": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "google-gemini/gemini-skills",
+    "stars": 464,
+    "lang": "Python",
+    "note": "Gemini API、SDK 和模型/代理交互的技能",
+    "change": "昨日第 5 名 · 上升 1 位"
+  },
+  {
+    "name": "commaai/openpilot",
+    "stars": 382,
+    "lang": "Python",
+    "note": "openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。",
+    "change": "昨日第 4 名 · 下降 1 位"
+  },
+  {
+    "name": "google/GNM",
+    "stars": 351,
+    "lang": "Python",
+    "note": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "NVIDIA/physicsnemo",
+    "stars": 304,
+    "lang": "Python",
+    "note": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
+    "change": "昨日第 10 名 · 上升 3 位"
+  },
+  {
+    "name": "0x4m4/hexstrike-ai",
+    "stars": 299,
+    "lang": "Python",
+    "note": "HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动渗透测试、漏洞发现、错误赏金自动化和安",
+    "change": "新进榜单"
+  },
+  {
+    "name": "immich-app/immich",
+    "stars": 165,
+    "lang": "TypeScript",
+    "note": "高性能自托管照片和视频管理解决方案。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "seemoo-lab/openhaystack",
+    "stars": 128,
+    "lang": "Swift",
+    "note": "立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。",
+    "change": "新进榜单"
+  }
+]
