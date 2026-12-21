@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Leonxlnx/cinetic",
+    "stars": 1369,
+    "lang": "TypeScript",
+    "note": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "google/GNM",
+    "stars": 1240,
+    "lang": "Python",
+    "note": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+    "change": "昨日第 6 名 · 上升 4 位"
+  },
+  {
+    "name": "immich-app/immich",
+    "stars": 682,
+    "lang": "TypeScript",
+    "note": "高性能自托管照片和视频管理解决方案。",
+    "change": "昨日第 9 名 · 上升 6 位"
+  },
+  {
+    "name": "debpalash/VoiceStudio",
+    "stars": 659,
+    "lang": "Python",
+    "note": "VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创建。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "stars": 613,
+    "lang": "Python",
+    "note": "超过 3,823 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和",
+    "change": "新进榜单"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "stars": 533,
+    "lang": "Rust",
+    "note": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+    "change": "昨日第 3 名 · 下降 3 位"
+  },
+  {
+    "name": "openhackai/OpenHack",
+    "stars": 511,
+    "lang": "TypeScript",
+    "note": "#1 开源渗透测试工具",
+    "change": "新进榜单"
+  },
+  {
+    "name": "google-research/harness2",
+    "stars": 352,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "HiveForensics-AI/knolo-core",
+    "stars": 327,
+    "lang": "JavaScript",
+    "note": "人工智能代理用来相互分享知识的开放框架。将知识打包到可移植、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，并证明使用了什么。本地优先、确定性、无需矢量数据库。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "antirez/ds4",
+    "stars": 202,
+    "lang": "C",
+    "note": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
+    "change": "新进榜单"
+  }
+]
