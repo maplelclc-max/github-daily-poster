@@ -1,0 +1,72 @@
+[
+  {
+    "name": "NVIDIA/NOCA",
+    "stars": 2518,
+    "lang": "Python",
+    "note": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "google/GNM",
+    "stars": 2312,
+    "lang": "Python",
+    "note": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "Leonxlnx/cinetic",
+    "stars": 1949,
+    "lang": "TypeScript",
+    "note": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
+    "change": "昨日第 1 名 · 下降 2 位"
+  },
+  {
+    "name": "openhackai/OpenHack",
+    "stars": 1089,
+    "lang": "TypeScript",
+    "note": "#1 开源渗透测试工具",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "NVIDIA/garak",
+    "stars": 1025,
+    "lang": "Python",
+    "note": "LLM漏洞扫描器",
+    "change": "昨日第 7 名 · 上升 2 位"
+  },
+  {
+    "name": "MengTo/Skills",
+    "stars": 920,
+    "lang": "HTML",
+    "note": "使用 Codex、Claude、Cursor 和其他 AI 编码代理的设计师和构建者的代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。",
+    "change": "昨日第 9 名 · 上升 3 位"
+  },
+  {
+    "name": "HKUDS/Vibe-Trading",
+    "stars": 838,
+    "lang": "Python",
+    "note": "“Vibe-Trading：您的个人交易代理”",
+    "change": "新进榜单"
+  },
+  {
+    "name": "sickn33/agentic-awesome-skills",
+    "stars": 828,
+    "lang": "Python",
+    "note": "超过 3,913 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和",
+    "change": "昨日第 6 名 · 下降 2 位"
+  },
+  {
+    "name": "fastrepl/anarlog",
+    "stars": 802,
+    "lang": "Rust",
+    "note": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+    "change": "昨日第 5 名 · 下降 4 位"
+  },
+  {
+    "name": "deepseek-ai/3FS",
+    "stars": 568,
+    "lang": "C++",
+    "note": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+    "change": "新进榜单"
+  }
+]
