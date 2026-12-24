@@ -1,0 +1,72 @@
+[
+  {
+    "name": "NVIDIA/NOCA",
+    "stars": 2957,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 1249,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "stars": 851,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "ruvnet/RuView",
+    "stars": 649,
+    "lang": "Rust",
+    "note": "Rust 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "earendil-works/pi",
+    "stars": 526,
+    "lang": "TypeScript",
+    "note": "TypeScript 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "stars": 414,
+    "lang": "Go",
+    "note": "Go 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "mrdoob/three.js",
+    "stars": 150,
+    "lang": "JavaScript",
+    "note": "JavaScript 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "n8n-io/n8n",
+    "stars": 139,
+    "lang": "TypeScript",
+    "note": "TypeScript 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "vllm-project/vllm",
+    "stars": 55,
+    "lang": "Python",
+    "note": "Python 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "golang/go",
+    "stars": 45,
+    "lang": "Go",
+    "note": "Go 开源项目，中文简介暂缺，点击查看项目说明。",
+    "change": "新进榜单"
+  }
+]
