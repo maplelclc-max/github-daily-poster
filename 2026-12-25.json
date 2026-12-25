@@ -1,0 +1,72 @@
+[
+  {
+    "name": "stablyai/orca",
+    "stars": 3035,
+    "lang": "TypeScript",
+    "note": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "NVIDIA/NOCA",
+    "stars": 1669,
+    "lang": "Python",
+    "note": "NVIDIA 开放计算机代理 (NOCA)：计算机使用代理和 CLI，用于隔离目标计算机上的桌面、浏览器和终端工作流程。",
+    "change": "昨日第 1 名 · 下降 1 位"
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 1251,
+    "lang": "Python",
+    "note": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+    "change": "昨日第 2 名 · 下降 1 位"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "stars": 1051,
+    "lang": "TypeScript",
+    "note": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+    "change": "新进榜单"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "stars": 986,
+    "lang": "Python",
+    "note": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+    "change": "昨日第 3 名 · 下降 2 位"
+  },
+  {
+    "name": "google-gemini/demolab",
+    "stars": 560,
+    "lang": "JavaScript",
+    "note": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+    "change": "新进榜单"
+  },
+  {
+    "name": "hacksider/Deep-Live-Cam",
+    "stars": 450,
+    "lang": "Python",
+    "note": "仅使用单个图像进行实时换脸和一键视频深度换脸",
+    "change": "新进榜单"
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "stars": 444,
+    "lang": "Go",
+    "note": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+    "change": "昨日第 6 名 · 下降 2 位"
+  },
+  {
+    "name": "anthropics/sandbox-runtime",
+    "stars": 435,
+    "lang": "TypeScript",
+    "note": "一种轻量级沙箱工具，用于在操作系统级别对任意进程实施文件系统和网络限制，而无需容器。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "earendil-works/pi",
+    "stars": 422,
+    "lang": "TypeScript",
+    "note": "AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI",
+    "change": "昨日第 5 名 · 下降 5 位"
+  }
+]
