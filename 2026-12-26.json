@@ -1,0 +1,72 @@
+[
+  {
+    "name": "ccch1mneyyy/dsh-Go",
+    "stars": 2375,
+    "lang": "Dart",
+    "note": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": 1962,
+    "lang": "Python",
+    "note": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+    "change": "昨日第 3 名 · 上升 1 位"
+  },
+  {
+    "name": "kalil0321/reverse-api-engineer",
+    "stars": 1504,
+    "lang": "Python",
+    "note": "将任何网站逆向工程化为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+    "change": "昨日第 5 名 · 上升 2 位"
+  },
+  {
+    "name": "pingdotgg/t3code",
+    "stars": 1281,
+    "lang": "TypeScript",
+    "note": "从任何计算机或手机控制 Claude Code、Codex 等的最佳方式",
+    "change": "与昨日持平"
+  },
+  {
+    "name": "google-gemini/demolab",
+    "stars": 870,
+    "lang": "JavaScript",
+    "note": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+    "change": "昨日第 6 名 · 上升 1 位"
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "stars": 469,
+    "lang": "Go",
+    "note": "安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。",
+    "change": "昨日第 8 名 · 上升 2 位"
+  },
+  {
+    "name": "thesysdev/openui",
+    "stars": 354,
+    "lang": "TypeScript",
+    "note": "生成式 UI 的开放标准",
+    "change": "新进榜单"
+  },
+  {
+    "name": "armanlife/arman-vpn-client",
+    "stars": 340,
+    "lang": "Go",
+    "note": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。适用于您的 Mozilla 帐户。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "pydantic/monty",
+    "stars": 294,
+    "lang": "Rust",
+    "note": "一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。",
+    "change": "新进榜单"
+  },
+  {
+    "name": "Gamer92000/echo-dot-assist",
+    "stars": 281,
+    "lang": "C",
+    "note": "将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留 Amazon 的麦克风处理和唤醒词引擎，用一个讲 ESPHome 或怀俄明州",
+    "change": "新进榜单"
+  }
+]
